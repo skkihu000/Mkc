@@ -1,0 +1,17 @@
+[project]
+name = "python-template"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "httpx>=0.28.1",
+    "instagrapi>=2.2.1",
+    "python-telegram-bot>=20.0",
+    "playwright>=1.40.0",
+    "pydantic>=2.0.0",
+    "requests>=2.31.0",
+    "pycryptodome>=3.23.0",
+    "crypto>=1.4.1",
+]

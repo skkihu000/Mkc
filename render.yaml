@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: sk-instagram-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: 8568665817:AAE9FL_JqoSotTImbPE30-5OOV0gBcgRWMU
+        sync: false
+      - key: 6856535935
+        sync: false
